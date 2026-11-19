@@ -6,8 +6,8 @@
 <!-- REPO-COUNT:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Proyectos_totales-49-059669?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos totales: 49">
-  <img src="https://img.shields.io/badge/Proyectos_privados-48-064e3b?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos privados: 48">
-  <img src="https://img.shields.io/badge/Proyectos_p%C3%BAblicos-1-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos públicos: 1">
+  <img src="https://img.shields.io/badge/Proyectos_privados-47-064e3b?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos privados: 47">
+  <img src="https://img.shields.io/badge/Proyectos_p%C3%BAblicos-2-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos públicos: 2">
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Activos_%C3%BAltimos_30_d%C3%ADas-24-047857?style=for-the-badge&logo=githubactions&logoColor=white" alt="Activos últimos 30 días: 24">
@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/C%23-3_repos-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#: 3 repos">
   <img src="https://img.shields.io/badge/JavaScript-2_repos-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript: 2 repos">
 </p>
-<p align="center"><sub>Actualizado automáticamente el 2026-11-04</sub></p>
+<p align="center"><sub>Actualizado automáticamente el 2026-11-19</sub></p>
 <!-- REPO-COUNT:END -->
 
 <!-- Texto animado -->
