@@ -11,7 +11,7 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Activos_%C3%BAltimos_30_d%C3%ADas-6-047857?style=for-the-badge&logo=githubactions&logoColor=white" alt="Activos últimos 30 días: 6">
-  <img src="https://img.shields.io/badge/Nuevos_en_2026-35-34d399?style=for-the-badge&logo=git&logoColor=black" alt="Nuevos en 2026: 35">
+  <img src="https://img.shields.io/badge/Nuevos_en_2027-0-34d399?style=for-the-badge&logo=git&logoColor=black" alt="Nuevos en 2027: 0">
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-22_repos-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python: 22 repos">
@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/C%23-3_repos-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#: 3 repos">
   <img src="https://img.shields.io/badge/JavaScript-2_repos-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript: 2 repos">
 </p>
-<p align="center"><sub>Actualizado automáticamente el 2026-12-23</sub></p>
+<p align="center"><sub>Actualizado automáticamente el 2027-01-01</sub></p>
 <!-- REPO-COUNT:END -->
 
 <!-- Texto animado -->
